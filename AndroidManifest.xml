@@ -1,19 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="com.appgarage.wifitest"
-    android:versionCode="3"
-    android:versionName="1.2-diag">
+    android:versionCode="4"
+    android:versionName="1.3-bare">
 
     <uses-sdk android:minSdkVersion="10" android:targetSdkVersion="10" />
 
     <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
     <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
-    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
-    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE" />
     <uses-permission android:name="android.permission.INTERNET" />
 
     <application
-        android:label="AppGarage WiFi"
+        android:label="WiFi Test"
         android:icon="@drawable/ic_launcher"
         android:allowBackup="false">
 
@@ -26,8 +24,8 @@
         <meta-data android:name="ivi.defaultDisplay" android:value="LOWER" />
 
         <activity
-            android:name="com.appgarage.wifi.MainActivity"
-            android:label="AppGarage WiFi"
+            android:name=".MainActivity"
+            android:label="WiFi Test"
             android:screenOrientation="landscape"
             android:keepScreenOn="true">
             <intent-filter>
