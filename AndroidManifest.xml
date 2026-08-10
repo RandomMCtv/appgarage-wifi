@@ -1,27 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="com.appgarage.wifi"
-    android:versionCode="1"
-    android:versionName="1.0">
+    android:versionCode="2"
+    android:versionName="1.1">
 
     <uses-sdk android:minSdkVersion="10" android:targetSdkVersion="10" />
 
-    <!-- WiFi permissions -->
     <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
     <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
     <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE" />
     <uses-permission android:name="android.permission.INTERNET" />
 
-    <!-- Required for WifiManager.getConfiguredNetworks() on API 10 -->
-    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
-
     <application
         android:label="AppGarage WiFi"
         android:icon="@drawable/ic_launcher"
         android:allowBackup="false">
 
-        <!-- ivi.isDistractive=false keeps it usable while driving -->
         <meta-data android:name="ivi.isDistractive"  android:value="false" />
         <meta-data android:name="ivi.shortcut"       android:value="true"  />
         <meta-data android:name="ivi.audio"          android:value="false" />
